@@ -10,9 +10,14 @@ EventHorizon is designed to elevate the Minecraft experience by introducing rand
 ## How to Play 
 The EventHorizon plug-in is designed to introduce novelty and added depth to existing Minecraft game modes. It works alongside external plug-ins such as Survival Games, Speedrun, and Taskcrafters, without replacing their core mechanics. The primary win conditions are determined by these companion plug-ins or set manually by server administrators. For instance, in a Hunger Games scenario, the last team or player remaining would win. Alternatively, administrators may choose to track metrics like player deaths and declare the team with the fewest as the winner. 
 
-### Players
-Check out the [user commands]() for more details on gameplay.
+### Administrators and Players 
+Check out the [commands and interface wiki](https://github.com/StrwbryPanda/EventHorizon/wiki/Commands-and-Interface) for more details on gameplay.
 
+### Config
+
+## Bug Report Log
+
+## To be Developed
 
 
 
