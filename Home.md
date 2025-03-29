@@ -1,9 +1,15 @@
 # Welcome to the EventHorizon wiki!!
+
 <p align="center">
 <img width="301" alt="varsity-owl-logo" src="https://github.com/user-attachments/assets/a23a7a80-414d-475a-b532-f1e4f921e57e" />
 </p>
-\
-## Goal
-The goal of EventHorizon is to enhance the Minecraft gameplay experience by introducing unpredictable, server-wide events that challenge players, promote adaptability, and increase replayability. Designed for both casual and competitive play, the plugin aims to keep each session fresh, engaging, and full of surprises.
 
-### Objective 
+## Goal & Objective 
+EventHorizon is designed to elevate the Minecraft experience by introducing random, server-wide events that impact all players. These unpredictable challenges encourage adaptability, strategic thinking, and teamwork, making each session unique and engaging. Built for both casual and competitive gameplay, EventHorizon adds variety and replay-ability by seamlessly integrating with other game mode plug-ins, ensuring that no two matches ever feel the same.
+
+## How to Play
+The EventHorizon plug-in is designed to introduce novelty and added depth to existing Minecraft game modes. It works alongside external plug-ins such as Survival Games, Speedrun, and Taskcrafters, without replacing their core mechanics. The primary win conditions are determined by these companion plug-ins or set manually by server administrators. For instance, in a Hunger Games scenario, the last team or player remaining would win. Alternatively, administrators may choose to track metrics like player deaths and declare the team with the fewest as the winner. 
+
+
+
+
