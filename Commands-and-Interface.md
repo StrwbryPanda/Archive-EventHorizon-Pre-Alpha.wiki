@@ -1,6 +1,7 @@
-## Admin Commands
-All commands used to interact with the EventHorizon plugin must begin with /eventhorizon.
+# How to Use EventHorizon Commands in Minecraft
+To interact with the EventHorizon plugin, all commands must start with /eventhorizon. The primary interface for user interaction will be chat commands, built using the Paper API command framework. This framework will be used to design and implement all core commands for the EventHorizon plugin, allowing users to control and interact with tournaments directly through the in-game chat.
 
+## Admin Commands
 - **/eventhorizon begin**
   - Command "begin" will start the tournament
 * **/eventhorizon end**
