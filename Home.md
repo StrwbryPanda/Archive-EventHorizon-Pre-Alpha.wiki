@@ -11,15 +11,16 @@ EventHorizon is designed to elevate the Minecraft experience by introducing rand
 The EventHorizon plug-in is designed to introduce novelty and added depth to existing Minecraft game modes. It works alongside external plug-ins such as Survival Games, Speedrun, and Taskcrafters, without replacing their core mechanics. The primary win conditions are determined by these companion plug-ins or set manually by server administrators. For instance, in a Hunger Games scenario, the last team or player remaining would win. Alternatively, administrators may choose to track metrics like player deaths and declare the team with the fewest as the winner. 
 
 ### Administrators and Players 
-Check out the [commands and interface wiki](https://github.com/StrwbryPanda/EventHorizon/wiki/Commands-and-Interface) for more details on gameplay.
+Check out the [Command Interface wiki](https://github.com/StrwbryPanda/EventHorizon/wiki/Commands-and-Interface) for more details on gameplay.
 
 ### Config
-Explore the [config wiki](https://github.com/StrwbryPanda/EventHorizon/wiki/Configuration-File#configyml-file) for more information on the config.yml file.
+Explore the [Config wiki](https://github.com/StrwbryPanda/EventHorizon/wiki/Configuration-File#configyml-file) for more information on the config.yml file.
 
 ## Bug Report Log
-Check out the [bug report log](https://github.com/StrwbryPanda/EventHorizon/wiki/EventHorizon-Bug-Reports-%F0%9F%90%9E) if you run into any issues while playing. 
+Check out the [Bug Report Log](https://github.com/StrwbryPanda/EventHorizon/wiki/EventHorizon-Bug-Reports-%F0%9F%90%9E) if you run into any issues while playing. 
 
 ## Potential Issues & Compatibility Problems
+Check out the [Potential Issues & Compatibility Problems](https://github.com/StrwbryPanda/EventHorizon/wiki/Potential-Issues-&-Compatibility-Problems-%E2%9A%A0%EF%B8%8F) section if you experience any unexpected behavior or plugin conflicts while using EventHorizon. It covers known issues, compatibility notes, and helpful tips for troubleshooting.
 
 ## To be Developed
 
