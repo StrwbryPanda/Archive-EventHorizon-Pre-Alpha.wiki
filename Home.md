@@ -17,6 +17,9 @@ Check out the [commands and interface wiki](https://github.com/StrwbryPanda/Even
 Explore the [config wiki](https://github.com/StrwbryPanda/EventHorizon/wiki/Configuration-File#configyml-file) for more information on the config.yml file.
 
 ## Bug Report Log
+Check out the [bug report log](https://github.com/StrwbryPanda/EventHorizon/wiki/EventHorizon-Bug-Reports-%F0%9F%90%9E) if you run into any issues while playing. 
+
+## Potential Issues & Compatibility Problems
 
 ## To be Developed
 
