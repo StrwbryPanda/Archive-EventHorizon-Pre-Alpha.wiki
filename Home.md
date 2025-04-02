@@ -14,6 +14,7 @@ The EventHorizon plug-in is designed to introduce novelty and added depth to exi
 Check out the [commands and interface wiki](https://github.com/StrwbryPanda/EventHorizon/wiki/Commands-and-Interface) for more details on gameplay.
 
 ### Config
+Explore the [config wiki](https://github.com/StrwbryPanda/EventHorizon/wiki/Configuration-File#configyml-file) for more information on the config.yml file.
 
 ## Bug Report Log
 
