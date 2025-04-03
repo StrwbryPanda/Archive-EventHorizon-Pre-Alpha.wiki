@@ -23,6 +23,6 @@ Check out the [Bug Report Log](https://github.com/StrwbryPanda/EventHorizon/wiki
 Check out the [Potential Issues & Compatibility Problems](https://github.com/StrwbryPanda/EventHorizon/wiki/Potential-Issues-&-Compatibility-Problems-%E2%9A%A0%EF%B8%8F) section if you experience any unexpected behavior or plugin conflicts while using EventHorizon. It covers known issues, compatibility notes, and helpful tips for troubleshooting.
 
 ## To be Developed
-
+Take a look at [Features in Development](https://github.com/StrwbryPanda/EventHorizon/wiki/Features-in-Development-%F0%9F%9A%A7) for upcoming features.
 
 
