@@ -1,0 +1,2 @@
+# Coming soon 🔜
+We currently have 22 unique events implemented, with a goal of expanding to 30+ events in future updates. Ongoing development focuses on incorporating feedback from testing sessions to improve gameplay balance and variety. All code is fully commented to ensure clarity, maintainability, and ease of collaboration.
