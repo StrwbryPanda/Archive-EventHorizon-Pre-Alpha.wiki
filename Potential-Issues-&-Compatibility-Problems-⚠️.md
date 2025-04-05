@@ -1,4 +1,3 @@
-# Potential Issues & Compatibility Problems ⚠️ 
 While EventHorizon is designed to work smoothly with most Paper-based Minecraft servers, there are a few potential issues and compatibility concerns to keep in mind:
 
 ## Command Conflicts
