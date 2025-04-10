@@ -2,18 +2,25 @@
 This page tracks known bugs, issues, and their current status for the EventHorizon plugin. Each bug is logged with a short description and progress status.
 
 ## 🔧 Bug List
-- [x] Events trigger despite stopping/pausing the tournament.
-- [x] Event weights have small bugs in setting one of the weights to 100%.
-- [x] Remove red 0 from scoreboard.
-- [x] When starting tournament, an event immediately triggers.
-- [x] Start vs Stop vs Pause vs Resume logic issues.
-- [ ] Events ignore players in spectator mode.
+- [ ] Pending for active bugs
 
 ## 📌 How to Report Bug
-If you find a new issue:
- 1. Create a new entry under this page with a short description.
- 2. Tag the status accordingly.
- 3. (Optional) Link any related commits or discussion threads
+If you discover a new issue or unexpected behavior in the system:
+
+1. Create a New Entry
+   - Go to the [Issues](https://github.com/StrwbryPanda/EventHorizon/issues) tab on the GitHub repository
+   - Click on "New Issue" and provide a short, clear title for the bug.
+
+2. Describe the Bug
+   - Include a brief summary of the problem.
+   - Add steps to reproduce, what you expected to happen, and what actually happened.
+   - (Optional) Include screenshots or logs if helpful.
+
+3. Tag the Status Accordingly
+   - Use appropriate labels (e.g., bug, needs-triage, UI, backend) to classify the issue.
+
+
+
 
 
 
