@@ -5,7 +5,7 @@ To interact with the EventHorizon plugin, all commands must start with /eventhor
 - **/eventhorizon begin**
   - Command "begin" will start the tournament
 * **/eventhorizon end**
-  - Command "ends" will concluded the tournament.
+  - Command "ends" will conclude the tournament.
 + **/eventhorizon pause**
   - Command "pause" will pause the tournament.
 - **/eventhorizon resume**
