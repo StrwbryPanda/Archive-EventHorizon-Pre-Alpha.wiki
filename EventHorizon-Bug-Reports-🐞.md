@@ -1,8 +1,14 @@
 # EventHorizon Bug Reports 
 This page tracks known bugs, issues, and their current status for the EventHorizon plugin. Each bug is logged with a short description and progress status.
 
-## 🔧 Bug List
-- [ ] Pending for active bugs
+## 🔧 Active Bug List
+- [ ] Events currently do not exclude players in spectator mode as intended.
+
+- [ ] Certain events require balancing adjustments for improved gameplay consistency.
+
+- [ ] Active potion effects are lost upon player death and not restored afterward.
+
+- [ ] Compatibility update needed for Minecraft version 1.21.5.
 
 ## 📌 How to Report Bug
 If you discover a new issue or unexpected behavior in the system:
